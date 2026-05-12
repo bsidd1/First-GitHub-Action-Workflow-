@@ -2,12 +2,11 @@ name: Bilal
 
 on:
   push:
-     branches: [ main ]
-     
-   jobs:
-     demo:
-       ruin-on: ubuntu-latest
+    branches: [ main ]
 
-       steps:
-         - name: greetings
-           run: echo "Hello From Apun"
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: greetings
+        run: echo "Hello From Apun"
