@@ -1,0 +1,13 @@
+name: Bilal
+
+on:
+  push:
+     branches: [ main ]
+     
+   jobs:
+     demo:
+       ruin-on: ubuntu-lateat
+
+       steps:
+         - name: greetings
+           run: echo "Hello From Apun"
