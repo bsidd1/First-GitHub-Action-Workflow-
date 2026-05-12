@@ -6,7 +6,7 @@ on:
      
    jobs:
      demo:
-       ruin-on: ubuntu-lateat
+       ruin-on: ubuntu-latest
 
        steps:
          - name: greetings
